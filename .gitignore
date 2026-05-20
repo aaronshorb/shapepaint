@@ -1,0 +1,18 @@
+# Java build output
+*.class
+target/
+
+# Packaged artifacts
+*.jar
+*.war
+*.ear
+
+# IDE files
+.idea/
+*.iml
+*.iws
+
+# Logs / crash files
+*.log
+hs_err_pid*
+replay_pid*
